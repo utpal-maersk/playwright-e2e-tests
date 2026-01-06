@@ -1,0 +1,17 @@
+{
+  "name": "playwright-e2e-tests",
+  "version": "1.0.0",
+  "description": "Playwright e2e test with ai and mcp",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [
+    "playwright",
+    "playwrighte2e"
+  ],
+  "author": "utpal",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3"
+  }
+}

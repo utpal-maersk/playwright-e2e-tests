@@ -1,0 +1,33 @@
+0 verbose cli /Users/Utpal.Gohain/.nvm/versions/node/v20.19.4/bin/node /Users/Utpal.Gohain/.nvm/versions/node/v20.19.4/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.4
+3 silly config load:file:/Users/Utpal.Gohain/.nvm/versions/node/v20.19.4/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/Utpal.Gohain/Documents/workspace/live/playwright-e2e-tests/.npmrc
+5 silly config load:file:/Users/Utpal.Gohain/.npmrc
+6 silly config load:file:/Users/Utpal.Gohain/.nvm/versions/node/v20.19.4/etc/npmrc
+7 verbose title npm init playwright@latest
+8 verbose argv "init" "playwright@latest"
+9 verbose logfile logs-max:10 dir:/Users/Utpal.Gohain/Documents/workspace/live/playwright-e2e-tests/npmcache/_logs/2026-01-06T06_20_22_439Z-
+10 verbose logfile /Users/Utpal.Gohain/Documents/workspace/live/playwright-e2e-tests/npmcache/_logs/2026-01-06T06_20_22_439Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmjs.org/create-playwright 538ms (cache miss)
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 silly idealTree buildDeps
+16 silly fetch manifest create-playwright@1.17.139
+17 silly packumentCache full:https://registry.npmjs.org/create-playwright cache-miss
+18 http fetch GET 200 https://registry.npmjs.org/create-playwright 814ms (cache miss)
+19 silly packumentCache full:https://registry.npmjs.org/create-playwright set size:undefined disposed:false
+20 silly placeDep ROOT create-playwright@1.17.139 OK for:  want: 1.17.139
+21 silly reify moves {}
+22 silly audit bulk request { 'create-playwright': [ '1.17.139' ] }
+23 silly tarball no local data for create-playwright@https://registry.npmjs.org/create-playwright/-/create-playwright-1.17.139.tgz. Extracting by manifest.
+24 http fetch GET 200 https://registry.npmjs.org/create-playwright/-/create-playwright-1.17.139.tgz 120ms (cache miss)
+25 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 245ms
+26 silly audit report {}
+27 verbose cwd /Users/Utpal.Gohain/Documents/workspace/live/playwright-e2e-tests
+28 verbose os Darwin 24.6.0
+29 verbose node v20.19.4
+30 verbose npm  v10.8.2
+31 verbose exit 0
+32 info ok
