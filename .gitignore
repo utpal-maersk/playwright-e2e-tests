@@ -6,3 +6,67 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# =====================
+# Dependencies
+# =====================
+node_modules/
+
+# =====================
+# Build output
+# =====================
+dist/
+build/
+out/
+
+# =====================
+# TypeScript
+# =====================
+*.tsbuildinfo
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================
+# Environment files
+# =====================
+.env
+.env.local
+.env.*.local
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Editor settings
+# =====================
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# =====================
+# Test tools
+# =====================
+playwright-report/
+test-results/
+.cypress/
+
+# =====================
+# Coverage
+# =====================
+coverage/
+
+# =====================
+# Cache
+# =====================
+.cache/
